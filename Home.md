@@ -1,1 +1,1 @@
-Welcome to the GithubActions wiki!
+Welcome to the Scoop-GithubActions wiki!
