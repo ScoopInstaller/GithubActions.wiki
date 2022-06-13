@@ -24,7 +24,7 @@ If version defined in manifest is not same as version extracted using checkver, 
 This test could fail for these reasons:
 
 1. General error when autoupdating properties
-    - [Example](https://github.com/lukesampson/scoop/issues/3584)
+    - [Example](https://github.com/ScoopInstaller/Scoop/issues/3584)
 1. Version cannot be matched
     1. Wrong regex
     1. Bad jsonpath
