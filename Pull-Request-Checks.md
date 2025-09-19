@@ -2,6 +2,15 @@
 
 Action which is taking care of manifests validation is executing these checks:
 
+## Lint
+Follow the [contribution guidelines](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md#for-scoop-buckets) for writing manifests.
+
+Navigate to the root of the bucket and execute the following command to format the manifests:
+
+```powershell
+.\bin\formatjson.ps1 -App appName
+```
+
 ## Description
 
 Description property has to exists.
@@ -35,12 +44,3 @@ This test could fail for these reasons:
 
 When manifest specify `$.autoupdate.hash` (or architecture specific property), then hashes have to be updated using specified automatic mode.
 This check will fail as soon as hash extraction is broken and file is downloaded.
-
-## Lint
-Follow the [contribution guidelines](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md#for-scoop-buckets) for writing manifests.
-
-Navigate to the root of the bucket and execute the following command to format the manifests:
-
-```powershell
-.\bin\formatjson.ps1 -App appName
-```
